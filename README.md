@@ -15,8 +15,8 @@ Use it for startup discovery, competitor watch, lead generation, investment sour
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [BetaList Search API](#betalist-search-api) | `/v2/betalist/search` | 1 | Search BetaList startups by keyword or open a listing page. |
-| [BetaList Startup API](#betalist-startup-api) | `/v2/betalist/startup` | 1 | Get one BetaList startup, including its pitch, makers, and topics. |
+| [BetaList Search API](#betalist-search-api) | `/v2/betalist/search` | 100 | Search BetaList startups by keyword or open a listing page. |
+| [BetaList Startup API](#betalist-startup-api) | `/v2/betalist/startup` | 100 | Get one BetaList startup, including its pitch, makers, and topics. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Search BetaList startups by keyword or open a listing page.
 
-`GET | POST https://api.piloterr.com/v2/betalist/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/betalist/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -170,7 +170,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Get one BetaList startup, including its pitch, makers, and topics.
 
-`GET | POST https://api.piloterr.com/v2/betalist/startup` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/betalist/startup` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -346,7 +346,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/betalist/search` **1**, `/v2/betalist/startup` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/betalist/search` **100**, `/v2/betalist/startup` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the BetaList API return?
 
